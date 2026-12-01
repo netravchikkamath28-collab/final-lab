@@ -7,3 +7,4 @@ payment =quantity*price
 print("farmers name:",name)
 print("milk quantity:",quantity)
 print("milk price:",price)
+print("total payment:",payment)
